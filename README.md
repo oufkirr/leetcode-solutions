@@ -1,5 +1,5 @@
 # leetcode-solutions
-Daily LeetCode solutions in Python , my progressing from Easy to Medium to Hard.
+Daily LeetCode solutions in Python , progressing from Easy to Medium to Hard.
 
 | # | Problem | Difficulty | Method | Solution |
 | --- | --- | --- | --- | --- |
